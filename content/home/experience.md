@@ -50,7 +50,7 @@ date_format = "1/2006"
   location = "Córdoba - Argentina"
   date_start = "2026-09-01"
   date_end = ""
-  description = """Espacio destinado a coordinar y gestionar la producción de datos cuantitativos que forma parte de los proyectos del Observatorio"""
+  description = """El Observatorio apoya proyectos de investigación cuya escala requiere de financiamiento sustancial, para generar conocimientos básicos y aplicados que transformen la realidad, impulsando el desarrollo social y cultural de la región"""
 
 
 
