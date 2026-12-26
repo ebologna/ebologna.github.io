@@ -2,7 +2,7 @@
 title: "Estudiantes migrantes en la educación argentina. Aproximación a su situación, condiciones de acceso a la educación y trayectorias."
 date: 2023-01-01
 publishDate: 2009-03-03T20:59:41.516167Z
-authors: ["Eduardo Leon Bologna", "Pablo Sebastián Gómez"]
+authors: ["admin", "Pablo Sebastián Gómez"]
 publication_types: "5"
 abstract: ""
 featured: false

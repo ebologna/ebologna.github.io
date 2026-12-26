@@ -1,13 +1,12 @@
 ---
+authors: [admin]
+summary: 'El uso potencial de la IA para el seguimiento de la evaluación en cursos masivos de estadística (IASE, Münster 2025).'
+tags: ["educación estadística", "inteligencia artificial"]
 title: Presentación IASE
-author: eb
 date: '2025-11-02'
 slug: []
 categories: []
-tags: []
 subtitle: ''
-summary: ''
-authors: []
 lastmod: '2025-11-26T17:17:01-03:00'
 featured: no
 image:

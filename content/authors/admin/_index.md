@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role: Migraciones - Métodos Cuantitativos
+role: Profesor de Estadística y Migraciones · Demografía y métodos cuantitativos
 
 # Organizations/Affiliations
 organizations:
@@ -65,6 +65,6 @@ user_groups:
 - Visitors
 ---
 
-Soy  investigador en Ciencias Sociales y profesor de Estadística y de Migraciones en carreras de grado y posgrado. En el campo de la demografía, me especializo en el estudio de la migraciones sur-sur. Actualmente dirijo la [Especialización en Producción y Análisis de Información para Políticas Públicas](https://sociales.unc.edu.ar/informacionparapoliticaspublicas) y el [Programa Migraciones y Movilidad Territorial de la Población](http://pdypp.cea.unc.edu.ar/), en el [Centro de Estudios Avanzados](https://sociales.unc.edu.ar/cea) de la [Facultad de Ciencias Sociales](https://sociales.unc.edu.ar/).
+Soy investigador en Ciencias Sociales y profesor de Estadística y de Migraciones en carreras de grado y posgrado. En el campo de la demografía, me especializo en el estudio de las migraciones sur-sur. Actualmente dirijo la [Especialización en Producción y Análisis de Información para Políticas Públicas](https://sociales.unc.edu.ar/informacionparapoliticaspublicas) y el [Programa Migraciones y Movilidad Territorial de la Población](http://pdypp.cea.unc.edu.ar/), en el [Centro de Estudios Avanzados](https://sociales.unc.edu.ar/cea) de la [Facultad de Ciencias Sociales](https://sociales.unc.edu.ar/).
 
 Me gusta explorar nuevos recursos metodológicos, tanto en investigación como en docencia. El objetivo de este espacio es doble; por un lado, ensayar esta herramienta de producción de blogs, en R, y por otro contribuir con investigadores y estudiantes que estén interesados en temas cercanos a los míos, proveyéndoles un cierto marco analítico, referencias bibliográficas, ejemplos de aplicación y fuentes de datos.
