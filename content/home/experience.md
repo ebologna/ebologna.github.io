@@ -10,7 +10,7 @@ subtitle = ""
 
 # Date format for experience
 #   Refer to https://sourcethemes.com/academic/docs/customization/#date-format
-date_format = "Jan 2006"
+date_format = "1/2006"
 
 # Experiences.
 #   Add/remove as many `[[experience]]` blocks below as you like.
@@ -20,7 +20,7 @@ date_format = "Jan 2006"
 [[experience]]
   title = "Profesor  Titular"
   company = "Universidad Nacional de Córdoba"
-  company_url = "www.unc.edu.ar"
+  company_url = "https://www.unc.edu.ar"
   location = "Córdoba"
   date_start = "2004-10-10"
   date_end = ""

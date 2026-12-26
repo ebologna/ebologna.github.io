@@ -1,13 +1,12 @@
 ---
+authors: [admin]
+summary: 'Migración interna en Argentina: patrones de movilidad en los censos 2010 y 2022 (XVIII Jornadas de AEPA, Córdoba 2025).'
+tags: [migraciones, Argentina, demografía]
 title: Presentación Jornadas de Población
-author: eb
 date: '2025-10-26'
 slug: []
 categories: []
-tags: []
 subtitle: ''
-summary: ''
-authors: []
 lastmod: '2025-11-26T17:00:49-03:00'
 featured: no
 image:

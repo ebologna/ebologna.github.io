@@ -2,7 +2,7 @@
 title: "Las metamorfosis sociodemográficas de flujos migratorios hacia Argentina en los últimos treinta años"
 date: 2024-07-09
 publishDate: 2009-03-03T20:59:41.516167Z
-authors: ["Eduardo Leon Bologna", "Pablo Sebastián Gómez"]
+authors: ["admin", "Pablo Sebastián Gómez"]
 publication_types: "5"
 abstract: ""
 featured: false

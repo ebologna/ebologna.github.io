@@ -1,13 +1,12 @@
 ---
+authors: [admin]
+summary: 'Especialización a distancia y curso de análisis de datos con software libre en la Universidad Nacional de Córdoba.'
+tags: [posgrado, "políticas públicas", "software libre"]
 title: Propuestas de Formación de Posgrado 2026
-author: ''
 date: '2025-11-26'
 slug: []
 categories: []
-tags: []
 subtitle: ''
-summary: ''
-authors: []
 lastmod: '2025-11-26T11:24:00-03:00'
 featured: no
 image:
@@ -20,7 +19,7 @@ projects: []
 ![](cinco.png)
 
 ## **Carrera de posgrado** - modalidad a distancia  
-[Especialización en Producción y Análisis de Información pora Políticas Públicas](https://sociales.unc.edu.ar/informacionparapoliticaspublicas)  
+[Especialización en Producción y Análisis de Información para Políticas Públicas](https://sociales.unc.edu.ar/informacionparapoliticaspublicas)  
 Centro de Estudios Avanzados - Facultad de Ciencias Sociales - Universidad Nacional de Córdoba
 
 

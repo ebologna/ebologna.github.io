@@ -4,9 +4,9 @@ author: eb
 date: '2025-08-31'
 slug: []
 categories: []
-tags: []
+tags: [migraciones, transnacionalismo, "migración sur-sur"]
 subtitle: ''
-summary: ''
+summary: 'Qué alcance tiene el concepto de transnacionalismo en las migraciones entre países del sur global.'
 authors: []
 lastmod: '2025-08-31T11:02:20-03:00'
 featured: no

@@ -37,6 +37,7 @@ removePathAccents = true  # Workaround for https://github.com/gohugoio/hugo/issu
 paginate = 10
 
 enableEmoji = true
+enableRobotsTXT = true  # robots.txt que apunta al sitemap
 footnotereturnlinkcontents = "<sup>^</sup>"
 ignoreFiles = ["\\.ipynb$", ".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$"]
 
@@ -48,6 +49,7 @@ ignoreFiles = ["\\.ipynb$", ".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "
   suffixes = ["webmanifest"]
 
 [outputFormats.WebAppManifest]
+  baseName = "index"
   mediaType = "application/manifest+json"
   rel = "manifest"
 

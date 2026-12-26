@@ -6,6 +6,10 @@
   HUGO_VERSION = "0.96.0"
   HUGO_ENABLEGITINFO = "true"
 
+[context.production]
+  # Usa el baseurl de config.toml: las URL canónicas quedan siempre en ebologna.rbind.io
+  command = "hugo --gc --minify"
+
 [context.production.environment]
   HUGO_ENV = "production"
 

@@ -1,4 +1,5 @@
 ---
+summary: 'Técnicas de visualización de datos con ggplot2, con ejemplos de la Encuesta Permanente de Hogares.'
 title: "Visualizaciones básicas con ggplot"
 authors:
 - admin

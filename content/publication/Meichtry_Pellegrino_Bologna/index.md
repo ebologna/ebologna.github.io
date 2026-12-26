@@ -2,7 +2,7 @@
 title: "Migrantes Latinoamericanos: El Estado de las Investigaciones en la Región"
 date: 2008-01-01
 publishDate: 2008-03-03T20:59:41.516167Z
-authors: ["Norma Meichtry", "Adela Pellegrino", "Eduardo Leon Bologna"]
+authors: ["Norma Meichtry", "Adela Pellegrino", "admin"]
 publication_types: "5"
 abstract: ""
 featured: false
