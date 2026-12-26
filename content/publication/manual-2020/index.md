@@ -9,7 +9,7 @@ featured: false
 publication: ""
 
 links:
-- name: acceder
+- name: acceder_libro
   url: https://estadisticaparacienciassociales.netlify.app/
 
 
