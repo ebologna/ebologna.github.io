@@ -1,6 +1,6 @@
 ---
 title: "Un Recorrido por los Métodos Cuantitativos en Ciencias Sociales a bordo de R"
-date: 2025-07-27
+date: 2026-07-20
 publishDate: 2020-03-03T20:59:41.516167Z
 authors: ["admin"]
 publication_types: "5"
@@ -9,8 +9,8 @@ featured: false
 publication: ""
 
 links:
-- name: acceder
-  url: https://manual-estadistica-bologna.netlify.app/
+- name: acceder al libro
+  url: https://estadisticaparacienciassociales.netlify.app/
 
 
 # Featured image
